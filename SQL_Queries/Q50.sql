@@ -1,0 +1,27 @@
+-- Q50. Give the commands to create our sample tables (salesmen, customer, orders) with all the necessary constraints like PRIMARY KEY, NOT NULL, UNIQUE, FOREIGN KEY.
+
+CREATE TABLE Salesman (
+    SNUM       NUMBER PRIMARY KEY,
+    SNAME      VARCHAR2(15) NOT NULL UNIQUE,
+    CITY       VARCHAR2(15),
+    COMMISSION NUMBER NOT NULL
+);
+
+CREATE TABLE Customer (
+    CNUM   NUMBER PRIMARY KEY,
+    CNAME  VARCHAR2(15) NOT NULL,
+    CITY   VARCHAR2(15) NOT NULL,
+    RATING NUMBER,
+    SNUM   NUMBER,
+    FOREIGN KEY (SNUM) REFERENCES Salesman (SNUM)
+);
+
+CREATE TABLE Orders (
+    ONUM   NUMBER PRIMARY KEY,
+    AMOUNT NUMBER(10, 2) NOT NULL,
+    ODATE  DATE NOT NULL,
+    CNUM   NUMBER,
+    SNUM   NUMBER,
+    FOREIGN KEY (CNUM) REFERENCES Customer (CNUM),
+    FOREIGN KEY (SNUM) REFERENCES Salesman (SNUM)
+);
