@@ -1,8 +1,60 @@
-# Hi, I'm Arman Kadiwal 👋
-BCA student from Palanpur, Gujarat. Learning AIOps at Al Nafi, frontend development, and Python.
-## Currently learning
-- DevOps / AIOps (Linux, Azure, Terraform)
-- Frontend development
-- Python
-## Projects
-- TurboC Data Structures Programs — 20 C programs: searching, sorting, stack, queue, linked list, BST, BFS/DFS
+# RDBMS
+BCA Semester 3 — RDBMS Practical SQL queries.
+Three sample tables (**Salesman**, **Customer**, **Orders**) and 55 SQL queries, organized in the [`SQL_Queries`](SQL_Queries) folder.
+## Contents
+- [tables.sql](SQL_Queries/tables.sql) — CREATE + INSERT for the three sample tables
+- [Q01.sql](SQL_Queries/Q01.sql) — Produce the order no, amount and date of all orders.
+- [Q02.sql](SQL_Queries/Q02.sql) — Give all the information about all the customers with salesman number 1001.
+- [Q03.sql](SQL_Queries/Q03.sql) — Display the information in the sequence of city, sname, snum, and Commission.
+- [Q04.sql](SQL_Queries/Q04.sql) — List of snum of all salesmen with orders in order table without duplicates.
+- [Q05.sql](SQL_Queries/Q05.sql) — List of all orders for more than Rs. 1000.
+- [Q06.sql](SQL_Queries/Q06.sql) — List out names and cities of all salesmen in London with commission above 10%.
+- [Q07.sql](SQL_Queries/Q07.sql) — List all customers excluding those with rating <= 100 or they are located in Rome.
+- [Q08.sql](SQL_Queries/Q08.sql) — List all order for more than Rs. 1000 except the orders of snum 1006 of 10/03/99.
+- [Q09.sql](SQL_Queries/Q09.sql) — List all orders taken on 10th March, April and June 1999.
+- [Q10.sql](SQL_Queries/Q10.sql) — List all customers whose names begin with a letter 'C'.
+- [Q11.sql](SQL_Queries/Q11.sql) — List all customers whose names begins with letter 'A' to 'G'.
+- [Q12.sql](SQL_Queries/Q12.sql) — List all orders with zero or NULL amount.
+- [Q13.sql](SQL_Queries/Q13.sql) — Find out the largest orders of salesman 1002 and 1007.
+- [Q14.sql](SQL_Queries/Q14.sql) — Calculate the Average and Sum of amount ordered.
+- [Q15.sql](SQL_Queries/Q15.sql) — Count the no. of salesmen currently having orders.
+- [Q16.sql](SQL_Queries/Q16.sql) — Find the largest order taken by each salesman on each date.
+- [Q17.sql](SQL_Queries/Q17.sql) — Find out each customer's smallest order.
+- [Q18.sql](SQL_Queries/Q18.sql) — Find out the customer in alphabetical order whose name begins with 'G'.
+- [Q19.sql](SQL_Queries/Q19.sql) — Display the no. of order for each day in the following format. There are "X" (No. of Orders) Orders on "Y" (Date in dd-mon-yy).
+- [Q20.sql](SQL_Queries/Q20.sql) — Assume each salesperson has a 12% commission. Write a query on the order table that will produce the Order number, salesman no and amount of commission for that order.
+- [Q21.sql](SQL_Queries/Q21.sql) — List all customers in descending order of rating.
+- [Q22.sql](SQL_Queries/Q22.sql) — Show the name of all customers with their salesman's name.
+- [Q23.sql](SQL_Queries/Q23.sql) — List all orders with the names of their customer and salesman.
+- [Q24.sql](SQL_Queries/Q24.sql) — List all orders by the customers not located in the same city as their salesman.
+- [Q25.sql](SQL_Queries/Q25.sql) — List all customers serviced by salesman with commission above 12%.
+- [Q26.sql](SQL_Queries/Q26.sql) — Find all pairs of customers having the same rating without duplication.
+- [Q27.sql](SQL_Queries/Q27.sql) — List all customers located in cities where salesman Niraj has customers.
+- [Q28.sql](SQL_Queries/Q28.sql) — List all salesmen who are living in the same city without duplicate rows.
+- [Q29.sql](SQL_Queries/Q29.sql) — Produce the name and city of all the customers with the same rating as Hardik.
+- [Q30.sql](SQL_Queries/Q30.sql) — Extract all orders of Miti.
+- [Q31.sql](SQL_Queries/Q31.sql) — Find all orders of the salesman who services 'Hardik'.
+- [Q32.sql](SQL_Queries/Q32.sql) — List all orders that are greater than the average of April 10, 1999.
+- [Q33.sql](SQL_Queries/Q33.sql) — Count the no. of customers with the rating above than the average rating of 'Surat'.
+- [Q34.sql](SQL_Queries/Q34.sql) — Using correlated sub query find the name and number of all customers with rating equal to Maximum for their city.
+- [Q35.sql](SQL_Queries/Q35.sql) — Find all customers having rating greater than any customer in 'Rome'.
+- [Q36.sql](SQL_Queries/Q36.sql) — Find all the customers who have greater rating than every customer in 'Rome'.
+- [Q37.sql](SQL_Queries/Q37.sql) — Select all customers whose rating doesn't match with any rating customer of 'Surat'.
+- [Q38.sql](SQL_Queries/Q38.sql) — Create a union of two queries that shows the names, cities and ratings of all customers. Those with rating of >= 200 should display 'HIGH RATING' and those with < 200 should display 'LOW RATING'.
+- [Q39.sql](SQL_Queries/Q39.sql) — Insert a row into salesmen table with the values snum is 1008, salesman name is Rakesh, City is unknown and commission is 14%.
+- [Q40.sql](SQL_Queries/Q40.sql) — Insert a row into customer table with values London, Pratik and 2008 for the columns city, Name and number.
+- [Q41.sql](SQL_Queries/Q41.sql) — Create another table Londonstaff having same structure as salesman table.
+- [Q42.sql](SQL_Queries/Q42.sql) — Insert all the rows of salesmen table with city London in the London staff table.
+- [Q43.sql](SQL_Queries/Q43.sql) — Create another table Day totals with two attributes date and total and insert rows into this table from order table.
+- [Q44.sql](SQL_Queries/Q44.sql) — Remove all orders from customer Chandu.
+- [Q45.sql](SQL_Queries/Q45.sql) — Increase the rating of all customers in Rome by 100.
+- [Q46.sql](SQL_Queries/Q46.sql) — Double the commission of all salesmen of London.
+- [Q47.sql](SQL_Queries/Q47.sql) — Delete the salesmen who produce the lowest order for each day.
+- [Q48.sql](SQL_Queries/Q48.sql) — Delete all customers with no current orders.
+- [Q49.sql](SQL_Queries/Q49.sql) — Write a command to add the item-name column to the order table.
+- [Q50.sql](SQL_Queries/Q50.sql) — Give the commands to create our sample tables (salesmen, customer, orders) with all the necessary constraints like PRIMARY KEY, NOT NULL, UNIQUE, FOREIGN KEY.
+- [Q51.sql](SQL_Queries/Q51.sql) — Create a view called big orders which stores all orders larger than Rs. 4000.
+- [Q52.sql](SQL_Queries/Q52.sql) — Create a view that shows all the customers who have the highest ratings.
+- [Q53.sql](SQL_Queries/Q53.sql) — Create a view that shows all the number of salesman in each city.
+- [Q54.sql](SQL_Queries/Q54.sql) — Create a view that shows the average and total orders for each salesmen after his name and number.
+- [Q55.sql](SQL_Queries/Q55.sql) — Create a view Show name that shows for each order the order no, amount, salesman name and the customer name.
