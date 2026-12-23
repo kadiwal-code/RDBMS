@@ -2,4 +2,4 @@
 
 SELECT * FROM Orders
 WHERE AMOUNT > (SELECT AVG(AMOUNT) FROM Orders
-                WHERE ODATE = DATE '1999-04-10');
+                WHERE ODATE = '1999-04-10');
